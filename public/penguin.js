@@ -68,7 +68,7 @@
     backgroundImage: `url("${SPRITE_URL}")`,
     left: x - SIZE / 2 + "px",
     top: y - SIZE / 2 + "px",
-    zIndex: 2147483647,
+    zIndex: 50 /* ниже лайтбокса (--z-lightbox: 100), выше дока */,
     opacity: "0",
   });
   document.body.appendChild(el);
@@ -133,7 +133,7 @@
     cursor: "pointer",
     boxShadow: "var(--shadow-dock, 0 2px 6px rgba(0,0,0,.15))",
     transition: "color .15s",
-    zIndex: 2147483647,
+    zIndex: 50 /* ниже лайтбокса (--z-lightbox: 100), выше дока */,
   });
   btn.addEventListener("mouseenter", () => { btn.style.color = "var(--fg-primary, #0a0c0f)"; });
   btn.addEventListener("mouseleave", () => { btn.style.color = "var(--fg-secondary, #435165)"; });

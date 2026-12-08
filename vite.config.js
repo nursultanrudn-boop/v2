@@ -25,6 +25,7 @@ export default defineConfig({
         "case-process-map.html",
         "case-licenses.html",
         "case-lct-hackathon.html",
+        "case-design-system.html",
       ],
     },
   },

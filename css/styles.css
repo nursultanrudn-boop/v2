@@ -1239,6 +1239,7 @@ body.case2 .case-sidebar {
 
 .case-row__platform {
   display: block;
+  white-space: nowrap;
   font-family: var(--font-body);
   font-size: 12px;
   font-weight: 500;
@@ -1895,6 +1896,14 @@ body.case2 .main-area > * + * {
   width: 100%;
   height: auto;
   border-radius: 16px;
+}
+
+/* Картинка с подписью-меткой над ней */
+.case2-figure {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
 }
 
 /* Пара «До / После» — два серых медиа-блока */

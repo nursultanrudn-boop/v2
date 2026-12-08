@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="ru" class="page-case">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Дизайн-система — Султан</title>
+    <link rel="icon" href="favicon.png" type="image/png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/styles.css?v=16" />
+    <script src="js/zoom-init.js"></script>
+  </head>
+  <body class="has-case-back case2">
+    <!-- Десктоп: текстура «код» + спотлайт (js/home-code-spotlight.js) -->
+    <div class="home-code-spotlight" hidden aria-hidden="true">
+      <canvas class="home-code-spotlight__canvas"></canvas>
+    </div>
+
+    <!-- ========== БЛОК: боковая навигация по кейсу ========== -->
+    <nav class="case-sidebar" aria-label="Быстрые кнопки навигации">
+      <a href="index.html" class="case-sidebar__link case-sidebar__back">
+        <img src="images/icons/icon-undo.svg" alt="" width="16" height="16" />
+        Назад
+      </a>
+      <a href="#section-summary" class="case-sidebar__link">Кратко</a>
+      <a href="#section-task" class="case-sidebar__link">Задача и моя роль</a>
+      <a href="#section-audit" class="case-sidebar__link">Аудит и стратегия</a>
+      <a href="#section-tokens" class="case-sidebar__link">Токены и компоненты</a>
+      <a href="#section-library" class="case-sidebar__link">Библиотека</a>
+      <a href="#section-theming" class="case-sidebar__link">Темизация</a>
+      <a href="#section-rollout" class="case-sidebar__link">Как внедряли</a>
+      <a href="#section-result" class="case-sidebar__link">Результат</a>
+      <a href="#section-retro" class="case-sidebar__link">Главный вывод</a>
+    </nav>
+
+    <a href="index.html" class="case-back-mobile" aria-label="Назад к кейсам">
+      <img src="images/icons/icon-undo.svg" alt="" width="16" height="16" />
+      Назад
+    </a>
+
+        <main class="main-area">
+
+      <!-- ========== БЛОК: герой-изображение ========== -->
+      <div class="case2-hero case2-hero--plain">
+        <video
+          src="videos/case-design-system.mp4?v=1"
+          autoplay
+          muted
+          loop
+          playsinline
+          preload="auto"
+          aria-label="Дизайн-система — токены, атомы и темизация"
+          class="media-desktop"
+        ></video>
+        <video
+          src="videos/case-design-system-mobile.mp4?v=1"
+          autoplay
+          muted
+          loop
+          playsinline
+          preload="auto"
+          aria-label="Дизайн-система — токены, атомы и темизация"
+          class="media-mobile"
+        ></video>
+      </div>
+
+      <h1 class="case2__title">Дизайн-система</h1>
+
+      <section id="section-summary" class="case2__block">
+        <p class="case2__label">Кратко</p>
+        <p class="case2__text">Единая дизайн-система для B2B-платформы: продукты RPA, BI&nbsp;и Process Studio.</p>
+        <p class="case2__text">Роль: продуктовый дизайнер, от&nbsp;аудита легаси до&nbsp;токенов, атомов и&nbsp;гайдов.</p>
+        <p class="case2__text">Собрал три уровня токенов и&nbsp;базовую библиотеку атомов на&nbsp;Ant Design. На&nbsp;ней строятся 5 продуктовых UI-китов, а&nbsp;тема и&nbsp;бренд продукта переключаются без перерисовки макетов.</p>
+      </section>
+
+      <section id="section-scale" class="case2__block">
+        <p class="case2__label">Масштаб</p>
+        <p class="case2__text">Атомы и&nbsp;5 продуктовых UI-китов на&nbsp;их основе</p>
+      </section>
+
+      <section id="section-contribution" class="case2__block">
+        <p class="case2__label">Мой вклад</p>
+        <p class="case2__text">Аудит UI, токены, атомы, темизация, гайды, синхронизация с&nbsp;разработкой</p>
+      </section>
+
+      <section id="section-platform" class="case2__block">
+        <p class="case2__label">Платформа</p>
+        <p class="case2__text">Web/Tablet/Mobile</p>
+      </section>
+
+      <section id="section-task" class="case2__block">
+        <p class="case2__label">Задача и&nbsp;моя роль</p>
+        <p class="case2__text">Платформа долго росла несколькими продуктами без общих правил. Одинаковые действия обозначались разными кнопками, цвета задавались hex-кодами, а&nbsp;под тёмную тему экраны перерисовывали вручную. Дизайнеру приходилось выбирать, какой компонент считать актуальным, или рисовать ещё один.</p>
+        <p class="case2__text">Когда RPA, BI&nbsp;и Process Studio стали развиваться параллельно, командам понадобились общие компоненты и&nbsp;правила, чтобы сохранять консистентность и&nbsp;быстрее выпускать функции.</p>
+        <p class="case2__text">Моя зона: аудит интерфейсов, токены, библиотека атомов, документация и&nbsp;синхронизация с&nbsp;разработкой.</p>
+        <figure class="case2-figure">
+          <div class="case2-audit"><img src="images/cases/design-system/case-ds-legacy.png" alt="Легаси-дизайн: 31 стиль текста на одном шрифте" loading="lazy" decoding="async" /></div>
+        </figure>
+      </section>
+
+      <section id="section-audit" class="case2__block">
+        <p class="case2__label">Аудит и&nbsp;стратегия</p>
+        <p class="case2__text">Начал с&nbsp;аудита: сравнил повторяющиеся элементы и&nbsp;стили, чтобы отделить оправданные различия от&nbsp;несогласованных решений. Расхождения нашлись на&nbsp;разных уровнях: 31 легаси-стиль текста на&nbsp;одном шрифте, цвета без смысловых имён, свои версии компонентов в&nbsp;каждом продукте.</p>
+        <p class="case2__text">По&nbsp;итогам выбрал стратегию: не&nbsp;ломать старые макеты, а&nbsp;сопоставить каждый легаси-стиль и&nbsp;цвет с&nbsp;новым токеном и&nbsp;постепенно перевести продукты на&nbsp;общую библиотеку.</p>
+        <figure class="case2-figure">
+          <div class="case2-audit"><img src="images/cases/design-system/case-ds-mapping.png" alt="Маппинг легаси-стилей на новые токены" loading="lazy" decoding="async" /></div>
+        </figure>
+      </section>
+
+      <section id="section-tokens" class="case2__block">
+        <p class="case2__label">Токены, компоненты, паттерны</p>
+        <p class="case2__text">Закрепил цвета и&nbsp;типографику в&nbsp;токенах трёх уровней: примитивы, семантика и&nbsp;бренд. Заголовки набираются в&nbsp;Montserrat, интерфейсный текст&nbsp;— в&nbsp;PT Root UI.</p>
+        <p class="case2__text">Примитивы хранят значения, семантика описывает роль, а&nbsp;компоненты ссылаются только на&nbsp;семантику. Поэтому значение меняется в&nbsp;одном месте и&nbsp;расходится по&nbsp;всем продуктам.</p>
+        <div class="case2-audit"><img src="images/cases/design-system/case-ds-type.png" alt="Типографика: Montserrat и PT Root UI" loading="lazy" decoding="async" /></div>
+        <div class="case2-audit"><img src="images/cases/design-system/case-ds-palette.png" alt="Палитра: 624 цветовых токена" loading="lazy" decoding="async" /></div>
+        <div class="case2-audit"><img src="images/cases/design-system/case-ds-arch.png" alt="Архитектура токенов: примитивы, семантика, бренд" loading="lazy" decoding="async" /></div>
+      </section>
+
+      <section id="section-library" class="case2__block">
+        <p class="case2__label">Библиотека и&nbsp;визуальный язык</p>
+        <p class="case2__text">Система устроена в&nbsp;два слоя. Атомы&nbsp;— общая база: кнопки, поля, теги, таблицы и&nbsp;всё, что используется во&nbsp;всех продуктах. Собрал их&nbsp;по структуре Ant Design, на&nbsp;котором написан фронтенд,&nbsp;— так макет и&nbsp;код говорят на&nbsp;одном языке.</p>
+        <p class="case2__text">Поверх атомов строятся 5 продуктовых UI-китов&nbsp;— RPA, BI, CPM, Process Studio и&nbsp;другие. В&nbsp;них живут компоненты конкретного продукта: элементы нотации, визуализации, карточки. Общее&nbsp;— в&nbsp;атомах, специфичное&nbsp;— в&nbsp;продуктовом ките.</p>
+        <div class="case2-audit"><img src="images/cases/design-system/case-ds-kits.png" alt="Атомы и продуктовые киты" loading="lazy" decoding="async" /></div>
+        <div class="case2-audit"><img src="images/cases/design-system/case-ds-comp.png" alt="75 компонентов-атомов" loading="lazy" decoding="async" /></div>
+        <div class="case2-audit"><img src="images/cases/design-system/case-ds-states.png" alt="Состояния компонентов" loading="lazy" decoding="async" /></div>
+      </section>
+
+      <section id="section-theming" class="case2__block">
+        <p class="case2__label">Темизация</p>
+        <p class="case2__text">Компоненты знают не&nbsp;цвет, а&nbsp;роль. Тема переключается режимом Light / Dark, а&nbsp;бренд продукта&nbsp;— режимом коллекции Brand Color: RPA получает Cobalt, BI&nbsp;— Slate Blue, PM&nbsp;— Aquamarine.</p>
+        <div class="case2-audit"><img src="images/cases/design-system/case-ds-brand.png" alt="Цвет продукта: Cobalt, Slate Blue, Aquamarine" loading="lazy" decoding="async" /></div>
+        <div class="case2-audit"><img src="images/cases/design-system/case-ds-dark.png" alt="Тёмная тема" loading="lazy" decoding="async" /></div>
+      </section>
+
+      <section id="section-rollout" class="case2__block">
+        <p class="case2__label">Как внедряли</p>
+        <p class="case2__text">Компоненты регулярно сверял с&nbsp;фронтенд-разработчиками: проверяли соответствие Ant Design и&nbsp;решали, что делать сейчас, а&nbsp;что позже.</p>
+        <p class="case2__text">Библиотека выходит версиями&nbsp;— сейчас в&nbsp;бете Atoms v.2, изменения фиксируются в&nbsp;Changelog. Написал 45 гайдлайнов на&nbsp;35 страницах компонентов&nbsp;— от&nbsp;Button и&nbsp;Input до&nbsp;Table. Раньше эти правила жили в&nbsp;головах и&nbsp;передавались на&nbsp;онбординге, теперь записаны рядом с&nbsp;каждым компонентом.</p>
+        <div class="case2-audit"><img src="images/cases/design-system/case-ds-guides.png" alt="Гайдлайны компонентов" loading="lazy" decoding="async" /></div>
+      </section>
+
+      <section id="section-result" class="case2__block">
+        <p class="case2__label">Результат</p>
+        <p class="case2__text">5 продуктовых UI-китов строятся на&nbsp;одной базе из&nbsp;75 атомов. Тёмная тема и&nbsp;бренд переключаются режимом переменных, без перерисовки. 914 токенов связывают макеты с&nbsp;кодом: названия совпадают с&nbsp;Ant Design, поэтому разработчикам проще переносить экраны. Легаси-стили сопоставлены с&nbsp;новыми, и&nbsp;старые макеты переходят на&nbsp;систему без поломок.</p>
+      </section>
+
+      <section id="section-retro" class="case2__block">
+        <p class="case2__label">Главный вывод</p>
+        <p class="case2__text">Дизайн-система&nbsp;— прежде всего договорённость об&nbsp;именах. Когда токены названы по&nbsp;смыслу, тема и&nbsp;бренд становятся настройкой, а&nbsp;не задачей на&nbsp;перерисовку.</p>
+      </section>
+
+      <section class="case2__block">
+        <p class="case2__label">Другие кейсы</p>
+        <ul class="home-list cases-body" role="list" aria-label="Другие кейсы">
+          <li class="home-list__item">
+            <a class="case-row" href="case-lct-hackathon.html">
+              <span class="case-row__tag">B2C</span>
+              <span class="case-row__name">Хакатон ЛЦТ</span>
+              <span class="case-row__slide">
+                <span class="case-row__platform">Mobile</span>
+                <span class="case-row__arrow" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M1 11L11 1M11 1H4M11 1V8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+              </span>
+            </a>
+          </li>
+          <li class="home-list__item">
+            <a class="case-row" href="case-notation-settings.html">
+              <span class="case-row__tag">B2B</span>
+              <span class="case-row__name">Раздел «Настройки нотации»</span>
+              <span class="case-row__slide">
+                <span class="case-row__platform">Web</span>
+                <span class="case-row__arrow" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M1 11L11 1M11 1H4M11 1V8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+              </span>
+            </a>
+          </li>
+          <li class="home-list__item">
+            <a class="case-row" href="case-licenses.html">
+              <span class="case-row__tag">B2B</span>
+              <span class="case-row__name">Раздел «Лицензии и права»</span>
+              <span class="case-row__slide">
+                <span class="case-row__platform">Web</span>
+                <span class="case-row__arrow" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M1 11L11 1M11 1H4M11 1V8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+              </span>
+            </a>
+          </li>
+        </ul>
+      </section>
+
+    </main>
+
+    <!-- ========== БЛОК: нижняя панель (контакты + резюме) ========== -->
+    <div class="dock-wrap dock-wrap--home">
+
+      <nav class="dock" aria-label="Соцсети и контакты">
+        <a
+          class="dock__icon-btn"
+          href="https://www.linkedin.com/in/nursultan-gadzhiev-b75b5a3a6/"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="LinkedIn"
+        >
+          <img src="images/icons/icon-linkedin.svg" width="20" height="20" alt="" aria-hidden="true" />
+        </a>
+
+        <span class="dock__divider" aria-hidden="true"></span>
+
+        <a
+          class="dock__icon-btn"
+          href="mailto:nursultan.rudn@gmail.com"
+          aria-label="Написать на почту"
+        >
+          <img src="images/icons/icon-mail.svg" width="20" height="20" alt="" aria-hidden="true" />
+        </a>
+
+        <span class="dock__divider" aria-hidden="true"></span>
+
+        <a
+          class="dock__icon-btn"
+          href="https://t.me/Haci_111"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Telegram"
+        >
+          <img src="images/icons/icon-telegram.svg" width="20" height="20" alt="" aria-hidden="true" />
+        </a>
+      </nav>
+
+      <div class="dock">
+        <a
+          class="btn-resume"
+          href="https://drive.google.com/file/d/19q0Uf9v3yKaOGCLnDr_3loC2RYQOXyEa/view?usp=sharing"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <g clip-path="url(#clip0_341_759)">
+              <path d="M10.6663 2C11.1765 1.99997 11.6674 2.19488 12.0385 2.54486C12.4097 2.89483 12.6331 3.3734 12.663 3.88267L12.6663 4V10.6667H13.1663C13.5977 10.6667 13.953 10.9947 13.9957 11.4147L13.9997 11.5V12.6667C13.9997 13.1768 13.8048 13.6677 13.4548 14.0388C13.1048 14.41 12.6263 14.6334 12.117 14.6633L11.9997 14.6667H5.33301C4.82287 14.6667 4.332 14.4718 3.96083 14.1218C3.58967 13.7718 3.36627 13.2933 3.33634 12.784L3.33301 12.6667V6H2.16634C1.96004 6.00009 1.76103 5.92366 1.60783 5.78548C1.45463 5.64731 1.35813 5.45722 1.33701 5.252L1.33301 5.16667V4C1.33298 3.48986 1.52789 2.99899 1.87786 2.62783C2.22784 2.25666 2.70641 2.03326 3.21567 2.00333L3.33301 2H10.6663ZM12.6663 12H6.66634V12.6667C6.66634 12.9 6.62634 13.1247 6.55301 13.3333H11.9997C12.1765 13.3333 12.3461 13.2631 12.4711 13.1381C12.5961 13.013 12.6663 12.8435 12.6663 12.6667V12ZM7.99967 8H6.66634C6.49642 8.00019 6.33299 8.06525 6.20943 8.1819C6.08587 8.29855 6.01152 8.45797 6.00156 8.6276C5.9916 8.79722 6.04679 8.96425 6.15585 9.09456C6.26491 9.22486 6.41961 9.3086 6.58834 9.32867L6.66634 9.33333H7.99967C8.16959 9.33315 8.33303 9.26808 8.45659 9.15143C8.58014 9.03479 8.6545 8.87536 8.66446 8.70574C8.67441 8.53611 8.61923 8.36908 8.51017 8.23878C8.4011 8.10848 8.2464 8.02474 8.07767 8.00467L7.99967 8ZM9.33301 5.33333H6.66634C6.48953 5.33333 6.31996 5.40357 6.19494 5.5286C6.06991 5.65362 5.99967 5.82319 5.99967 6C5.99967 6.17681 6.06991 6.34638 6.19494 6.4714C6.31996 6.59643 6.48953 6.66667 6.66634 6.66667H9.33301C9.50982 6.66667 9.67939 6.59643 9.80441 6.4714C9.92944 6.34638 9.99967 6.17681 9.99967 6C9.99967 5.82319 9.92944 5.65362 9.80441 5.5286C9.67939 5.40357 9.50982 5.33333 9.33301 5.33333ZM3.33301 3.33333C3.1562 3.33333 2.98663 3.40357 2.8616 3.5286C2.73658 3.65362 2.66634 3.82319 2.66634 4V4.66667H3.33301V3.33333Z" fill="white"/>
+            </g>
+            <defs>
+              <clipPath id="clip0_341_759">
+                <rect width="16" height="16" fill="white"/>
+              </clipPath>
+            </defs>
+          </svg>
+          Резюме
+        </a>
+      </div>
+
+      <!-- Моб. версия: возврат на главную (заменяет соцсети + резюме) -->
+      <div class="dock case-home-dock">
+        <a class="btn-resume" href="index.html">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M5.24677 2.24577C5.44194 2.05085 5.75859 2.05092 5.9538 2.24577C6.14879 2.44097 6.14876 2.75759 5.9538 2.9528L4.40692 4.49968H9.19989C11.7954 4.49968 13.8997 6.60351 13.9001 9.1989C13.9001 11.7946 11.7956 13.8991 9.19989 13.8991H7.9997C7.72378 13.8988 7.4997 13.6751 7.4997 13.3991C7.5 13.1234 7.72397 12.8994 7.9997 12.8991H9.19989C11.2433 12.8991 12.9001 11.2423 12.9001 9.1989C12.8997 7.15579 11.2431 5.49968 9.19989 5.49968H4.40692L5.9538 7.04558C6.14885 7.24074 6.1487 7.55735 5.9538 7.75261C5.75857 7.94784 5.44204 7.94777 5.24677 7.75261L2.84638 5.35319C2.65151 5.15797 2.65142 4.84133 2.84638 4.64616L5.24677 2.24577Z" fill="currentColor"/>
+          </svg>
+          Вернуться на главную
+        </a>
+      </div>
+
+    </div>
+
+    <script src="js/main.js" defer></script>
+    <script src="js/home-code-spotlight.js" defer></script>
+    <script src="js/lightbox.js?v=2" defer></script>
+  <script data-goatcounter="https://sultan-gadzhiev.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+    <script src="penguin.js?v=9" data-sprite="penguin.png" defer></script>
+  </body>
+</html>
