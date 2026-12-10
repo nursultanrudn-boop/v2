@@ -243,7 +243,7 @@
   }
 
   // --- Поведение, когда курсор стоит на месте ---
-  // Через 2–3 секунды пингвин зевает и засыпает, потом просыпается («удивился»),
+  // Через 1 секунду пингвин зевает и засыпает, потом просыпается («удивился»),
   // немного сидит, чешется или осматривается, и снова ложится спать — по кругу.
   let needNext = true;  // при новой остановке заново планируем первое действие
   let nextAt = 0;       // на каком idleTime начнётся следующее действие
@@ -271,7 +271,7 @@
     // Первый раз после остановки — всегда засыпает
     if (!sleptBefore) {
       sleptBefore = true;
-      return startIdleAnim("sleeping", rand(60, 110)); // 6–11 секунд сна
+      return startIdleAnim("sleeping", rand(25, 35)); // первый сон короткий, 2.5–3.5 с
     }
     const options = ["sleeping", "sleeping", "scratchSelf", "look"];
     if (x < 32) options.push("scratchWallW");
@@ -279,7 +279,7 @@
     if (x > window.innerWidth - 32) options.push("scratchWallE");
     if (y > window.innerHeight - 32) options.push("scratchWallS");
     const name = options[Math.floor(Math.random() * options.length)];
-    if (name === "sleeping") startIdleAnim("sleeping", rand(60, 110));
+    if (name === "sleeping") startIdleAnim("sleeping", rand(40, 60));
     else if (name === "look") startIdleAnim("look", rand(12, 20));
     else startIdleAnim(name, rand(14, 24));
   }
@@ -289,7 +289,7 @@
 
     if (needNext) {
       needNext = false;
-      nextAt = idleTime + rand(20, 30); // 2–3 секунды на месте
+      nextAt = idleTime + 10; // 1 секунда на месте, потом зевает и засыпает
     }
 
     if (!idleAnim && idleTime >= nextAt) pickIdleAnim();
@@ -318,7 +318,7 @@
       } else {
         idleAnim = null;
         idleFrame = 0;
-        nextAt = idleTime + rand(25, 50);                       // пауза 2.5–5 сек
+        nextAt = idleTime + rand(30, 50);                       // пауза 3–5 сек
       }
     }
   }
